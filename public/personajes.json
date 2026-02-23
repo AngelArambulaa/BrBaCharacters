@@ -271,5 +271,21 @@
         ],
         "nickname": "",
         "portrayed": "Emily Rios"
+    },
+    {
+    "char_id": 16,
+    "name": "The Cousins",
+    "birthday": "Unknown",
+    "occupation": [
+        "Cartel Enforcers",
+        "Hitmen"
+    ],
+    "img": "https://tse4.mm.bing.net/th/id/OIP.ubk9AsGYUn4g639bFKXRnAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "status": "Deceased",
+    "appearance": [
+        3
+    ],
+    "nickname": "The Cousins",
+    "portrayed": "Daniel Moncada & Luis Moncada"
     }
 ]
